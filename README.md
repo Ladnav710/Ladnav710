@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+I'm a welder and independent builder starting a research and development llc fabricating vessels for use in land development in coastal estuaries for land resuscitation and its fauna by not only small drones but also using compatible textiles with marshes and estuaries for grant proposals seeking to answer land procurment and farming potentials. . I want to use Grok Ultra and early access to generate designs and weld procedures for my projects, write code for esp32's on drones, then apply them to the products I'm building the business around. My work also touches embedded and robotics firmware and early-stage inventions, and I'm looking to prototype faster and work through the technical and planning problems I'm taking on over the next few months.
 <!--
 **Ladnav710/Ladnav710** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
