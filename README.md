@@ -1,7 +1,8 @@
 ## Hi there 👋
 I'm a welder and independent builder starting a research and development llc
 
-The intention is to fabricating vessels for use in land development in coastal estuaries for land resuscitation and its fauna by not only small drones but also using compatible textiles with marshes and estuaries for grant proposals seeking to answer land procurment and farming potentials. . 
+The intention is to fabricate vessels for use in wet-land development. Also interested in grant proposals seeking answers to land procurement and farming potentials like oysters eg.
+Those fauna require sensitive water parameter censors for effective cultivation and farming therefor a small drone monitoring. 
 
 I seek to use Grok Ultra and early access to generate designs and weld procedures for my projects, write code for esp32's on drones, then apply them to the products I'm building the business around. My work also touches embedded and robotics firmware and early-stage inventions, and I'm looking to prototype faster and work through the technical and planning problems I'm taking on over the next few months.
 <!--
